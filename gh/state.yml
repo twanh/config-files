@@ -1,0 +1,4 @@
+checked_for_update_at: 2020-10-27T15:11:08.534096013+01:00
+latest_release:
+    version: v1.2.0
+    url: https://github.com/cli/cli/releases/tag/v1.2.0

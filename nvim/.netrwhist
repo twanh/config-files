@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =6
+let g:netrw_dirhist_6='/home/twan'
+let g:netrw_dirhist_5='/home/twan/code/work-o-clock'
+let g:netrw_dirhist_4='/home/twan/code/work-o-clock/api'
+let g:netrw_dirhist_3='/home/twan/code/work-o-clock'
+let g:netrw_dirhist_2='/home/twan/code/work-o-clock/internal'
+let g:netrw_dirhist_1='/home/twan/code/work-o-clock'
+let g:netrw_dirhist_0='/home/twan/code/work-o-clock/internal'
+let g:netrw_dirhist_9='/home/twan/code/work-o-clock'
+let g:netrw_dirhist_8='/home/twan/code/work-o-clock/internal'
+let g:netrw_dirhist_7='/home/twan/code/work-o-clock'
