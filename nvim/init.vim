@@ -46,11 +46,6 @@ set termguicolors
 " Highlight the symbol and its references when holding the cursor.
 autocmd CursorHold * silent call CocActionAsync('highlight')
 
-" Symbol renaming.
-nmap <leader>rn <Plug>(coc-rename)
-" Coc explorer
-nmap <space>e :CocCommand explorer<CR>
-
 " Enable deoplete
 let g:deoplete#enable_at_startup = 1
 call deoplete#custom#option('omni_patterns', { 'go': '[^. *\t]\.\w*' })
