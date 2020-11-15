@@ -8,6 +8,10 @@ endif
 
 call plug#begin('~/.config/nvim/autoload/plugged')
 
+" Typescript plugins
+Plug 'mhartington/nvim-typescript'
+
+
 Plug 'ayu-theme/ayu-vim'
 Plug 'dracula/vim'
 Plug 'sheerun/vim-polyglot'
@@ -30,7 +34,6 @@ Plug 'vim-airline/vim-airline'
 Plug 'vim-airline/vim-airline-themes'
 Plug 'shougo/deoplete.nvim', { 'do': ':UpdateRemotePlugins' }
 Plug 'preservim/tagbar'
-
 call plug#end()
 
 syntax enable

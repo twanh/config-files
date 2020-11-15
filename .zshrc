@@ -82,6 +82,9 @@ plugins=(
     python
     virtualenv
     zsh-syntax-highlighting
+    go
+    docker
+    docker-compose
 )
 
 source $ZSH/oh-my-zsh.sh
@@ -129,6 +132,12 @@ export VIRTUALENVWRAPPER_VIRTUALENV=/usr/local/bin/virtualenv
 source /usr/local/bin/virtualenvwrapper.sh
 clear
 
+# Have fzf ignore gitignore files 
+# export FZF_DEFAULT_COMMAND='ag --hidden --ignore .git -g ""'
+# export FZF_DEFAULT_COMMAND='ag -g ""'
+
+
+
 
 
 # Some nice aliases
@@ -148,6 +157,7 @@ alias ga='git add'
 alias gaa='git add -U'
 alias gc='git commit'
 alias gcm='git commit -m'
+alias gpsh='git push'
 
 
 # Enable byobu
