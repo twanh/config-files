@@ -5,7 +5,7 @@
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
 # Path to your oh-my-zsh installation.
-export ZSH="/home/twan/.oh-my-zsh"
+export ZSH="/home/twanh/.oh-my-zsh"
 
 # Set name of the theme to load --- if set to "random", it will
 # load a random theme each time oh-my-zsh is loaded, in which case,
@@ -81,14 +81,17 @@ plugins=(
     pip
     python
     virtualenv
-    zsh-syntax-highlighting
-    go
+ #   zsh-syntax-highlighting
+    golang
     docker
     docker-compose
 )
 
 source $ZSH/oh-my-zsh.sh
-ROBYRUSSEL_RIGHT_PROMPT_ELEMENTS=(status virtualenv)
+#ROBYRUSSEL_RIGHT_PROMPT_ELEMENTS=(status virtualenv)
+
+# Make WSL start in ~
+cd ~ 
 
 # User configuration
 
@@ -120,23 +123,28 @@ ROBYRUSSEL_RIGHT_PROMPT_ELEMENTS=(status virtualenv)
 # export GOROOT=$GOROOT:~/code/go
 #export GOPATH=$GOPATH:~/code/go
 
+# ENABLE AFTER GO IS INSTALLED
 # Add go the path
 export PATH=$PATH:/usr/local/go/bin
 
+# Add to the PATH
+export PATH=$PATH:/home/twanh/.local/bin
+
 # Venv wrapper
 export WORKON_HOME=~/.virtualenvs
-export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python
-export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
-export VIRTUALENVWRAPPER_VIRTUALENV=/usr/local/bin/virtualenv
+#export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python
+#export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+#export VIRTUALENVWRAPPER_VIRTUALENV=/usr/local/bin/virtualenv
 
-source /usr/local/bin/virtualenvwrapper.sh
-clear
+# source /usr/local/bin/virtualenvwrapper.sh
+# clear
 
 # Have fzf ignore gitignore files 
 # export FZF_DEFAULT_COMMAND='ag --hidden --ignore .git -g ""'
 # export FZF_DEFAULT_COMMAND='ag -g ""'
 
-
+# NPM 
+export PATH=~/.npm-global/bin:$PATH
 
 
 
@@ -162,16 +170,16 @@ alias gpsh='git push'
 
 # Enable byobu
 # Only enable byobu in Gnome
-if ! pgrep -x "i3" > /dev/null # Checks if i3 is _not_ running
-then
+# if ! pgrep -x "i3" > /dev/null # Checks if i3 is _not_ running
+# then
     # If it's not running, gnome is active, so launch byobu
-    _byobu_sourced=1 . /usr/bin/byobu-launch 2>/dev/null || true
-fi
+ #    _byobu_sourced=1 . /usr/bin/byobu-launch 2>/dev/null || true
+# fi
 
 
 
 # Enabel z - easy jumping arround 
-. /opt/z/z.sh
+# . /opt/z/z.sh
 
 # Proton vpn
 alias proton="sudo protonvpn"
@@ -187,5 +195,17 @@ alias tll='todo.sh list'
 alias ta="todo.sh add" 
 
 # Alias for nvim
-alias nv='nvim .'
-alias nvf='nvim '
+alias nvim='~/bin/nvim/nvim.appimage'
+alias nvd='~/bin/nvim/nvim.appimage .'
+alias nv='~/bin/nvim/nvim.appimage'
+# Edit the nvim init.vim (cofig)
+alias nvc='~/bin/nvim/nvim.appimage ~/.config/nvim/init.vim' 
+# Edit the zshrc
+alias nvz='~/bin/nvim/nvim.appimage ~/.config/.zshrc'
+
+# View markdown files in terminal (https://tosbourn.com/view-markdown-files-terminal/)
+rmd () {
+	  pandoc $1 | lynx -stdin
+	}
+
+
