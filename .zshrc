@@ -91,7 +91,7 @@ source $ZSH/oh-my-zsh.sh
 #ROBYRUSSEL_RIGHT_PROMPT_ELEMENTS=(status virtualenv)
 
 # Make WSL start in ~
-cd ~ 
+# cd ~ 
 
 # User configuration
 
@@ -146,7 +146,8 @@ export WORKON_HOME=~/.virtualenvs
 # NPM 
 export PATH=~/.npm-global/bin:$PATH
 
-
+# Bitwarden completion
+eval "$(bw completion --shell zsh); compdef _bw bw;"
 
 # Some nice aliases
 
@@ -194,6 +195,16 @@ alias t='todo.sh'
 alias tll='todo.sh list'
 alias ta="todo.sh add" 
 
+# TMUX
+# alias tmux="TERM=screen-256color-bce tmux"
+alias tmux='tmux -2'
+
+# TMUX shortcuts
+alias tmn='tmux -2 -u new'
+alias tma='tmux -2 -u attach'
+alias tma='tmux -2 ls'
+
+
 # Alias for nvim
 alias nvim='~/bin/nvim/nvim.appimage'
 alias nvd='~/bin/nvim/nvim.appimage .'
@@ -202,7 +213,10 @@ alias nv='~/bin/nvim/nvim.appimage'
 alias nvc='~/bin/nvim/nvim.appimage ~/.config/nvim/init.vim' 
 # Edit the zshrc
 alias nvz='~/bin/nvim/nvim.appimage ~/.config/.zshrc'
-
+# Edit the alacrity config
+alias nva='~/bin/nvim/nvim.appimage /mnt/c/Users/twanh/AppData/Roaming/alacritty/alacritty.yml'
+# Edit the tmux config
+alias nvt='~/bin/nvim/nvim.appimage ~/.config/.tmux.conf'
 # View markdown files in terminal (https://tosbourn.com/view-markdown-files-terminal/)
 rmd () {
 	  pandoc $1 | lynx -stdin
