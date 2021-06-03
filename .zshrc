@@ -2,11 +2,7 @@
 # Therefore a symlink is created with `ln -s ~/.config/.zshrc ~/.zshrc` 
 
 # If you come from bash you might have to change your $PATH.
-# export PATH=$HOME/bin:/usr/local/bin:$PATH
-
-# Path to your oh-my-zsh installation.
-export ZSH="/home/twanh/.oh-my-zsh"
-
+# export PATH=$HOME/bin:/usr/local/bin:$PATH Path to your oh-my-zsh installation.  export ZSH="/home/twanh/.oh-my-zsh"
 # Set name of the theme to load --- if set to "random", it will
 # load a random theme each time oh-my-zsh is loaded, in which case,
 # to know which specific one was loaded, run: echo $RANDOM_THEME
@@ -16,9 +12,7 @@ ZSH_THEME="robbyrussell"
 # Set list of themes to pick from when loading at random
 # Setting this variable when ZSH_THEME=random will cause zsh to load
 # a theme from this variable instead of looking in ~/.oh-my-zsh/themes/
-# If set to an empty array, this variable will have no effect.
-# ZSH_THEME_RANDOM_CANDIDATES=( "robbyrussell" "agnoster" )
-
+# If set to an empty array, this variable will have no effect.  ZSH_THEME_RANDOM_CANDIDATES=( "robbyrussell" "agnoster" )
 # Uncomment the following line to use case-sensitive completion.
 # CASE_SENSITIVE="true"
 
@@ -87,8 +81,8 @@ plugins=(
     docker-compose
 )
 
-source $ZSH/oh-my-zsh.sh
-#ROBYRUSSEL_RIGHT_PROMPT_ELEMENTS=(status virtualenv)
+source $HOME/.oh-my-zsh/oh-my-zsh.sh
+# ROBYRUSSEL_RIGHT_PROMPT_ELEMENTS=(status virtualenv)
 
 # Make WSL start in ~
 # cd ~ 
@@ -119,22 +113,38 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+# Add firefox dev to the path
+export PATH=/opt/firefox/firefox:$PATH
+
 # Update the GOPATH to also include the code folder
 # export GOROOT=$GOROOT:~/code/go
 #export GOPATH=$GOPATH:~/code/go
 
 # ENABLE AFTER GO IS INSTALLED
 # Add go the path
-export PATH=$PATH:/usr/local/go/bin
+export PATH=/usr/local/go/bin:$HOME/bin:$PATH
+export GOPATH=$HOME/go
+export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
 
 # Add to the PATH
-export PATH=$PATH:/home/twanh/.local/bin
+export PATH=/home/twanh/.local/bin:$PATH
+
+# Add TexLive to path
+export PATH=/usr/local/texlive/2021/bin/x86_64-linux:$PATH
+# Add TexLive to man path
+export MANPATH=/usr/local/texlive/2021/texmf-dist/doc/man:$MANPATH
+
+# Set NVIM as default editor
+# export EDITOR=~/bin/nvim/nvim.appimage
+export EDITOR=nvim
 
 # Venv wrapper
 export WORKON_HOME=~/.virtualenvs
 #export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python
 #export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 #export VIRTUALENVWRAPPER_VIRTUALENV=/usr/local/bin/virtualenv
+
+alias activate='source .venv/bin/activate'
 
 # source /usr/local/bin/virtualenvwrapper.sh
 # clear
@@ -147,15 +157,21 @@ export WORKON_HOME=~/.virtualenvs
 export PATH=~/.npm-global/bin:$PATH
 
 # Bitwarden completion
-eval "$(bw completion --shell zsh); compdef _bw bw;"
+# eval "$(bw completion --shell zsh); compdef _bw bw;"
+
+export LANG=en_US.UTF-8
+export LC_CTYPE=en_US.UTF-8
+
 
 # Some nice aliases
 
-alias cc="cd ~/code/"
+alias cc="cd ~/.config/"
 alias c="code ."
+alias cn="cd ~/Dropbox/notes/"
+alias cw="cd ~/workspace/"
 
 alias ll="ls -l"
-alias lla="ls -la"
+alias la="ls -la"
 
 # Make sudo work :)
 #alias sudo="nocorrect sudo \t "
@@ -163,24 +179,10 @@ alias lla="ls -la"
 alias cgh='cd ~/github/' # cd into the github directory
 alias gss='git status' # gs is an program/command
 alias ga='git add'
-alias gaa='git add -U'
+alias gau='git add -u'
 alias gc='git commit'
 alias gcm='git commit -m'
 alias gpsh='git push'
-
-
-# Enable byobu
-# Only enable byobu in Gnome
-# if ! pgrep -x "i3" > /dev/null # Checks if i3 is _not_ running
-# then
-    # If it's not running, gnome is active, so launch byobu
- #    _byobu_sourced=1 . /usr/bin/byobu-launch 2>/dev/null || true
-# fi
-
-
-
-# Enabel z - easy jumping arround 
-# . /opt/z/z.sh
 
 # Proton vpn
 alias proton="sudo protonvpn"
@@ -196,30 +198,37 @@ alias tll='todo.sh list'
 alias ta="todo.sh add" 
 
 # TMUX
-# alias tmux="TERM=screen-256color-bce tmux"
+# export TERM="xterm-256color"
+alias tmux="TERM=screen-256color-bce tmux -2"
 alias tmux='tmux -2'
 
 # TMUX shortcuts
 alias tmn='tmux -2 -u new'
-alias tma='tmux -2 -u attach'
-alias tma='tmux -2 ls'
+alias tma='tmux -2 -u attach -t'
+alias tmls``='tmux -2 ls'
 
+# Tmuxinator shortcuts
+
+alias tstart='tmuxinator start'
 
 # Alias for nvim
-alias nvim='~/bin/nvim/nvim.appimage'
-alias nvd='~/bin/nvim/nvim.appimage .'
-alias nv='~/bin/nvim/nvim.appimage'
-# Edit the nvim init.vim (cofig)
-alias nvc='~/bin/nvim/nvim.appimage ~/.config/nvim/init.vim' 
+alias nvd='nvim .'
+alias nv='nvim'
+# Edit the nvim init.vim (config)
+alias nvc='nvim ~/.config/nvim/init.vim' 
 # Edit the zshrc
-alias nvz='~/bin/nvim/nvim.appimage ~/.config/.zshrc'
-# Edit the alacrity config
-alias nva='~/bin/nvim/nvim.appimage /mnt/c/Users/twanh/AppData/Roaming/alacritty/alacritty.yml'
+alias nvz='nvim ~/.zshrc'
+# Edit the kitty/alactritty config
+alias nvk-'nvim ~/.config/kitty/kitty.conf'
+alias nva='nvim ~/.config/alacritty/alacritty.yml'
 # Edit the tmux config
-alias nvt='~/bin/nvim/nvim.appimage ~/.config/.tmux.conf'
-# View markdown files in terminal (https://tosbourn.com/view-markdown-files-terminal/)
-rmd () {
-	  pandoc $1 | lynx -stdin
-	}
+alias nvt='nvim ~/.tmux.conf'
+# Edit notes
+export NOTESDIR='/home/twanh/Dropbox/notes/notes/'
+alias nvn='nvim $NOTESDIR' 
+
+# Homebrew
+echo 'eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)' >> /home/twanh/.zprofile
+eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 
 
