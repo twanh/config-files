@@ -231,4 +231,5 @@ alias nvn='nvim $NOTESDIR'
 echo 'eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)' >> /home/twanh/.zprofile
 eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 
-
+# Docker
+alias dcc='docker-compose'
