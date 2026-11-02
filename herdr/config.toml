@@ -1,0 +1,43 @@
+onboarding = false
+[ui.toast]
+delivery = "herdr"
+
+[ui]
+pane_borders = true
+pane_gaps = true
+accent = "#FFCC66"
+show_agent_labels_on_pane_borders = true
+hide_tab_bar_when_single_tab = true
+confirm_close = true
+
+agent_panel_sort = "priority"
+[theme]
+name = "catppuccin-mocha"
+auto_switch = false
+
+[theme.custom]
+accent = "#FFCC66"
+panel_bg = "#1F2430"
+surface0 = "#242936"
+surface1 = "#2D3640"
+overlay0 = "#5C6773"
+overlay1 = "#707A8C"
+text = "#D9D7CE"
+subtext0 = "#8A9199"
+mauve = "#D4BFFF"
+green = "#BBE67E"
+yellow = "#FFD57F"
+red = "#F07178"
+blue = "#5CCFE6"
+teal = "#95E6CB"
+peach = "#FFAE57"
+
+[keys]
+prefix = "ctrl+b"
+previous_workspace = "q"
+next_workspace = "e"
+reload_config = "prefix+r"
+detach = "prefix+shift+q"
+
+[terminal]
+default_shell = "zsh"

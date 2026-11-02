@@ -9,6 +9,7 @@
 # See https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
 ZSH_THEME="robbyrussell"
 
+export HALLO=123
 # Set list of themes to pick from when loading at random
 # Setting this variable when ZSH_THEME=random will cause zsh to load
 # a theme from this variable instead of looking in ~/.oh-my-zsh/themes/
@@ -113,6 +114,10 @@ source $HOME/.oh-my-zsh/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+# Add neovim to the path
+export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
+
+
 # Add firefox dev to the path
 export PATH=/opt/firefox/firefox:$PATH
 
@@ -133,6 +138,14 @@ export PATH=/home/twanh/.local/bin:$PATH
 export PATH=/usr/local/texlive/2021/bin/x86_64-linux:$PATH
 # Add TexLive to man path
 export MANPATH=/usr/local/texlive/2021/texmf-dist/doc/man:$MANPATH
+
+
+# Add my custom scripts to the path
+export PATH=~/bin/scripts:$PATH
+
+#DENO
+export DENO_INSTALL="/home/twanh/.deno"
+export PATH="$DENO_INSTALL/bin:$PATH"
 
 # Set NVIM as default editor
 # export EDITOR=~/bin/nvim/nvim.appimage
@@ -183,6 +196,8 @@ alias gau='git add -u'
 alias gc='git commit'
 alias gcm='git commit -m'
 alias gpsh='git push'
+# Only add files that are already ready to be commited
+alias gac='git add -u $(git diff --name-only --cached)'
 
 # Proton vpn
 alias proton="sudo protonvpn"
@@ -233,3 +248,22 @@ eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 
 # Docker
 alias dcc='docker-compose'
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+# Maven
+export M2_HOME=~/opt/apache-maven-3.9.9
+export PATH=$M2_HOME/bin:$PATH
+
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/home/twanh/workspace/thesis/thesis-advent-of-agents/google-cloud-sdk/path.zsh.inc' ]; then . '/home/twanh/workspace/thesis/thesis-advent-of-agents/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/home/twanh/workspace/thesis/thesis-advent-of-agents/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/twanh/workspace/thesis/thesis-advent-of-agents/google-cloud-sdk/completion.zsh.inc'; fi
+
+[[ "$TERM_PROGRAM" == "kiro" ]] && . "$(kiro --locate-shell-integration-path zsh)"
+
+# opencode
+export PATH=/home/twanh/.opencode/bin:$PATH
