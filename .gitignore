@@ -63,3 +63,6 @@ todoist/config.json
 
 opencode/service.json
 
+opencode/herdr-opencode/
+opencode/herdr-tui-session.js
+opencode/plugins/
