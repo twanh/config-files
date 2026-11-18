@@ -1,0 +1,48 @@
+[colors.bright]
+black = "#686868"
+blue = "#65bddb"
+cyan = "#9debcf"
+green = "#58c49c"
+magenta = "#f17676"
+red = "#f58c7d"
+white = "#ffffff"
+yellow = "#ffd165"
+
+[colors.normal]
+black = "#212733"
+blue = "#60b8d6"
+cyan = "#98e6ca"
+green = "#53bf97"
+magenta = "#ec7171"
+red = "#f08778"
+white = "#fafafa"
+yellow = "#fdcc60"
+
+[colors.primary]
+background = "#1f2430"
+bright_foreground = "#f28779"
+foreground = "#cbccc6"
+
+[env]
+TERM = "xterm-256color"
+
+[font.bold]
+family = "FiraMono Nerd Font"
+style = "Bold"
+
+[font.bold_italic]
+family = "Hack Nerd Font Mono"
+style = "Bold Italic"
+
+[font.italic]
+family = "FiraMono Nerd Font"
+style = "Italic"
+
+[font.normal]
+family = "FiraMono Nerd Font"
+style = "Regular"
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"
