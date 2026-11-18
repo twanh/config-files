@@ -1,0 +1,234 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "bg": "#1f2430",
+    "bgAlt": "#242936",
+    "bgPanel": "#232834",
+    "bgElement": "#2d3440",
+    "line": "#171b24",
+    "fg": "#cccac2",
+    "fgMuted": "#707a8c",
+    "comment": "#5c6773",
+    "accent": "#ffcc66",
+    "keyword": "#ffad66",
+    "func": "#ffd580",
+    "entity": "#73d0ff",
+    "string": "#d5ff80",
+    "regexp": "#95e6cb",
+    "markup": "#f28779",
+    "constant": "#dfbfff",
+    "tag": "#5ccfe6",
+    "error": "#ff6666",
+    "warning": "#ffcc66",
+    "added": "#87d96c",
+    "removed": "#f27983",
+    "selection": "#34455a",
+    "guide": "#3d4751",
+    "gutter": "#707a8c66",
+    "diffAddedBg": "#283b36",
+    "diffRemovedBg": "#3b2b33",
+    "diffContextBg": "#232834"
+  },
+  "theme": {
+    "primary": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "secondary": {
+      "dark": "entity",
+      "light": "entity"
+    },
+    "accent": {
+      "dark": "constant",
+      "light": "constant"
+    },
+    "error": {
+      "dark": "error",
+      "light": "error"
+    },
+    "warning": {
+      "dark": "warning",
+      "light": "warning"
+    },
+    "success": {
+      "dark": "added",
+      "light": "added"
+    },
+    "info": {
+      "dark": "tag",
+      "light": "tag"
+    },
+    "text": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "textMuted": {
+      "dark": "fgMuted",
+      "light": "fgMuted"
+    },
+    "background": {
+      "dark": "bg",
+      "light": "bg"
+    },
+    "backgroundPanel": {
+      "dark": "bgPanel",
+      "light": "bgPanel"
+    },
+    "backgroundElement": {
+      "dark": "bgElement",
+      "light": "bgElement"
+    },
+    "border": {
+      "dark": "guide",
+      "light": "guide"
+    },
+    "borderActive": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "borderSubtle": {
+      "dark": "bgElement",
+      "light": "bgElement"
+    },
+    "diffAdded": {
+      "dark": "added",
+      "light": "added"
+    },
+    "diffRemoved": {
+      "dark": "removed",
+      "light": "removed"
+    },
+    "diffContext": {
+      "dark": "fgMuted",
+      "light": "fgMuted"
+    },
+    "diffHunkHeader": {
+      "dark": "entity",
+      "light": "entity"
+    },
+    "diffHighlightAdded": {
+      "dark": "string",
+      "light": "string"
+    },
+    "diffHighlightRemoved": {
+      "dark": "markup",
+      "light": "markup"
+    },
+    "diffAddedBg": {
+      "dark": "diffAddedBg",
+      "light": "diffAddedBg"
+    },
+    "diffRemovedBg": {
+      "dark": "diffRemovedBg",
+      "light": "diffRemovedBg"
+    },
+    "diffContextBg": {
+      "dark": "diffContextBg",
+      "light": "diffContextBg"
+    },
+    "diffLineNumber": {
+      "dark": "fgMuted",
+      "light": "fgMuted"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "diffAddedBg",
+      "light": "diffAddedBg"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "diffRemovedBg",
+      "light": "diffRemovedBg"
+    },
+    "markdownText": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "markdownHeading": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "markdownLink": {
+      "dark": "entity",
+      "light": "entity"
+    },
+    "markdownLinkText": {
+      "dark": "tag",
+      "light": "tag"
+    },
+    "markdownCode": {
+      "dark": "string",
+      "light": "string"
+    },
+    "markdownBlockQuote": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "markdownEmph": {
+      "dark": "keyword",
+      "light": "keyword"
+    },
+    "markdownStrong": {
+      "dark": "markup",
+      "light": "markup"
+    },
+    "markdownHorizontalRule": {
+      "dark": "guide",
+      "light": "guide"
+    },
+    "markdownListItem": {
+      "dark": "entity",
+      "light": "entity"
+    },
+    "markdownListEnumeration": {
+      "dark": "constant",
+      "light": "constant"
+    },
+    "markdownImage": {
+      "dark": "entity",
+      "light": "entity"
+    },
+    "markdownImageText": {
+      "dark": "tag",
+      "light": "tag"
+    },
+    "markdownCodeBlock": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "syntaxComment": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "syntaxKeyword": {
+      "dark": "keyword",
+      "light": "keyword"
+    },
+    "syntaxFunction": {
+      "dark": "func",
+      "light": "func"
+    },
+    "syntaxVariable": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "syntaxString": {
+      "dark": "string",
+      "light": "string"
+    },
+    "syntaxNumber": {
+      "dark": "constant",
+      "light": "constant"
+    },
+    "syntaxType": {
+      "dark": "entity",
+      "light": "entity"
+    },
+    "syntaxOperator": {
+      "dark": "keyword",
+      "light": "keyword"
+    },
+    "syntaxPunctuation": {
+      "dark": "fg",
+      "light": "fg"
+    }
+  }
+}
