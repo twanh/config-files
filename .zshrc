@@ -244,7 +244,7 @@ alias nvn='nvim $NOTESDIR'
 
 # Homebrew
 echo 'eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)' >> /home/twanh/.zprofile
-eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
+#eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 
 # Docker
 alias dcc='docker-compose'
@@ -267,3 +267,4 @@ if [ -f '/home/twanh/workspace/thesis/thesis-advent-of-agents/google-cloud-sdk/c
 
 # opencode
 export PATH=/home/twanh/.opencode/bin:$PATH
+eval "$(uv generate-shell-completion zsh)"
